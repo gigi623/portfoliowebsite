@@ -1,0 +1,152 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  color: white;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: normal;
+  color: white;
+}
+
+p {
+  font-size: 14px;
+  margin: 5px 0;
+  color: white;
+}
+
+.bookshelf {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 5px;
+  margin: 150px auto 0;
+  width: 80%;
+  border-bottom: 1px solid black;
+}
+
+.book {
+  width: 90px;
+  border: 1px solid black;
+  writing-mode: vertical-rl;
+  padding: 15px;
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.book:nth-child(1) {
+  background-color: rgb(96, 203, 203);
+  height: 240px;
+}
+
+.book:nth-child(2) {
+  background-color: rgb(246, 174, 102);
+  height: 280px;
+}
+
+.book:nth-child(3) {
+  background-color: palegreen;
+  height: 265px;
+}
+
+.book:nth-child(4) {
+  background-color: rgb(232, 232, 140);
+  height: 220px;
+}
+
+.book:nth-child(5) {
+  background-color: rgb(207, 184, 253);
+  height: 295px;
+}
+
+.book:nth-child(6) {
+  background-color: rgb(179, 255, 132);
+  height: 245px;
+}
+
+.book:nth-child(7) {
+  background-color: pink;
+  height: 224px;
+}
+
+.back-button {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  color: black;
+  font-size: 14px;
+  text-decoration: none;
+  border: 1px solid black;
+  padding: 8px 16px;
+}
+
+.project-page {
+  padding: 100px 30px 30px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.project-page h1 {
+  color: black;
+}
+
+.project-content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.sketch {
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.sketch iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: none;
+  transform-origin: top left;
+}
+
+.description {
+  flex: 1;
+  min-width: 0;
+  max-width: 500px;
+  background-color: #303030;
+  color: white;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.project-one {
+  background-color: rgb(96, 203, 203);
+}
+
+.project-two {
+  background-color: rgb(246, 174, 102);
+}
+
+.project-three {
+  background-color: palegreen;
+}
+
+.project-four {
+  background-color: rgb(232, 232, 140);
+}
+
+.project-five {
+  background-color: rgb(207, 184, 253);
+}
+
+.project-six {
+  background-color: rgb(179, 255, 132);
+}
+
+.project-seven {
+  background-color: pink;
+}
