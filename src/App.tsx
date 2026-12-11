@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
+import { HashRouter, Routes, Route, Link } from 'react-router-dom'
 import Project1 from './Assignment1'
 import Project2 from './Assignment2'
 import Project3 from './Assignment3'
@@ -34,7 +34,7 @@ function Home() {
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/project1" element={<Project1 />} />
@@ -45,7 +45,7 @@ function App() {
         <Route path="/project6" element={<Project6 />} />
         <Route path="/project7" element={<Project7 />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
