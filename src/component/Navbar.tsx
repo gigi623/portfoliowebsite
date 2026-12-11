@@ -1,18 +1,11 @@
-"use client"
-
-import default function Navbar() {
-    return (
-<nav>  className = "flex"
-
-<div>        
-<p > Home </p>
-</p> about </p>
-<p> projects </p>
-
-
-</div>
-</nav>
-
-
-    );
+export default function Navbar() {
+  return (
+    <nav className="flex">
+      <div>
+        <p>Home</p>
+        <p>About</p>
+        <p>Projects</p>
+      </div>
+    </nav>
+  )
 }
